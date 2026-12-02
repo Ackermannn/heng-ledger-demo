@@ -1,0 +1,1063 @@
+{
+  "app": "衡录 · 家庭资产月结簿",
+  "version": 1,
+  "exportedAt": "2025-12-31T00:00:00.000Z",
+  "snapshots": [
+    {
+      "id": "demo-2024-01",
+      "month": "2024-01",
+      "assets": [
+        {
+          "id": "demo-cash-2024-01",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 39622.75
+        },
+        {
+          "id": "demo-fund-2024-01",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 100599.48
+        },
+        {
+          "id": "demo-home-2024-01",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1650000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-01",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 19517.59
+        },
+        {
+          "id": "demo-mortgage-2024-01",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 640000
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5794.13,
+        "plannedExpense": 0,
+        "monthlyEssential": 10621.02
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-02",
+      "month": "2024-02",
+      "assets": [
+        {
+          "id": "demo-cash-2024-02",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 39808.45
+        },
+        {
+          "id": "demo-fund-2024-02",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 91481.52
+        },
+        {
+          "id": "demo-home-2024-02",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1652200
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-02",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 5089.15
+        },
+        {
+          "id": "demo-mortgage-2024-02",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 636850
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4681.76,
+        "plannedExpense": 0,
+        "monthlyEssential": 11404.85
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-03",
+      "month": "2024-03",
+      "assets": [
+        {
+          "id": "demo-cash-2024-03",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 44862.73
+        },
+        {
+          "id": "demo-fund-2024-03",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 104803.38
+        },
+        {
+          "id": "demo-home-2024-03",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1654400
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-03",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 4364.88
+        },
+        {
+          "id": "demo-mortgage-2024-03",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 633700
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5503.79,
+        "plannedExpense": 0,
+        "monthlyEssential": 11024.48
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-04",
+      "month": "2024-04",
+      "assets": [
+        {
+          "id": "demo-cash-2024-04",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 41593.64
+        },
+        {
+          "id": "demo-fund-2024-04",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 93879.79
+        },
+        {
+          "id": "demo-home-2024-04",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1656600
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-04",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 8918.47
+        },
+        {
+          "id": "demo-mortgage-2024-04",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 630550
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4600.05,
+        "plannedExpense": 32000,
+        "monthlyEssential": 12103.28
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-05",
+      "month": "2024-05",
+      "assets": [
+        {
+          "id": "demo-cash-2024-05",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 45744.72
+        },
+        {
+          "id": "demo-fund-2024-05",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 98385.18
+        },
+        {
+          "id": "demo-home-2024-05",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1658800
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-05",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 3566.71
+        },
+        {
+          "id": "demo-mortgage-2024-05",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 627400
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5407.63,
+        "plannedExpense": 0,
+        "monthlyEssential": 11305.87
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-06",
+      "month": "2024-06",
+      "assets": [
+        {
+          "id": "demo-cash-2024-06",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 46574.02
+        },
+        {
+          "id": "demo-fund-2024-06",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 104314.45
+        },
+        {
+          "id": "demo-home-2024-06",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1661000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-06",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 8257.39
+        },
+        {
+          "id": "demo-mortgage-2024-06",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 624250
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4687.55,
+        "plannedExpense": 15000,
+        "monthlyEssential": 11562.89
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-07",
+      "month": "2024-07",
+      "assets": [
+        {
+          "id": "demo-cash-2024-07",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 45344.69
+        },
+        {
+          "id": "demo-fund-2024-07",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 107973.9
+        },
+        {
+          "id": "demo-home-2024-07",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1663200
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-07",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 14969.68
+        },
+        {
+          "id": "demo-mortgage-2024-07",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 621100
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5419.27,
+        "plannedExpense": 0,
+        "monthlyEssential": 11651.87
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-08",
+      "month": "2024-08",
+      "assets": [
+        {
+          "id": "demo-cash-2024-08",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 47786.98
+        },
+        {
+          "id": "demo-fund-2024-08",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 116929.46
+        },
+        {
+          "id": "demo-home-2024-08",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1665400
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-08",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 10517.82
+        },
+        {
+          "id": "demo-mortgage-2024-08",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 617950
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4604.69,
+        "plannedExpense": 0,
+        "monthlyEssential": 10936.17
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-09",
+      "month": "2024-09",
+      "assets": [
+        {
+          "id": "demo-cash-2024-09",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 49169.66
+        },
+        {
+          "id": "demo-fund-2024-09",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 108365.09
+        },
+        {
+          "id": "demo-home-2024-09",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1667600
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-09",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 10025.49
+        },
+        {
+          "id": "demo-mortgage-2024-09",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 614800
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4999.18,
+        "plannedExpense": 0,
+        "monthlyEssential": 11930.39
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-10",
+      "month": "2024-10",
+      "assets": [
+        {
+          "id": "demo-cash-2024-10",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 47334.06
+        },
+        {
+          "id": "demo-fund-2024-10",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 121007.92
+        },
+        {
+          "id": "demo-home-2024-10",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1669800
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-10",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 9549.8
+        },
+        {
+          "id": "demo-mortgage-2024-10",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 611650
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5705.62,
+        "plannedExpense": 0,
+        "monthlyEssential": 11156.97
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-11",
+      "month": "2024-11",
+      "assets": [
+        {
+          "id": "demo-cash-2024-11",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 51128.34
+        },
+        {
+          "id": "demo-fund-2024-11",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 116449.26
+        },
+        {
+          "id": "demo-home-2024-11",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1672000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-11",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 6283.65
+        },
+        {
+          "id": "demo-mortgage-2024-11",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 608500
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5674.27,
+        "plannedExpense": 32000,
+        "monthlyEssential": 11144.28
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2024-12",
+      "month": "2024-12",
+      "assets": [
+        {
+          "id": "demo-cash-2024-12",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 49550.33
+        },
+        {
+          "id": "demo-fund-2024-12",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 126465.7
+        },
+        {
+          "id": "demo-home-2024-12",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1674200
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2024-12",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 6906.86
+        },
+        {
+          "id": "demo-mortgage-2024-12",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 605350
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5661.17,
+        "plannedExpense": 0,
+        "monthlyEssential": 11199.11
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-01",
+      "month": "2025-01",
+      "assets": [
+        {
+          "id": "demo-cash-2025-01",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 49589.16
+        },
+        {
+          "id": "demo-fund-2025-01",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 137658.86
+        },
+        {
+          "id": "demo-home-2025-01",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1676400
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-01",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 12409.27
+        },
+        {
+          "id": "demo-mortgage-2025-01",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 602200
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4760.59,
+        "plannedExpense": 0,
+        "monthlyEssential": 12155.22
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-02",
+      "month": "2025-02",
+      "assets": [
+        {
+          "id": "demo-cash-2025-02",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 52462.99
+        },
+        {
+          "id": "demo-fund-2025-02",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 139504.08
+        },
+        {
+          "id": "demo-home-2025-02",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1678600
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-02",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 8937.24
+        },
+        {
+          "id": "demo-mortgage-2025-02",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 599050
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5480.11,
+        "plannedExpense": 0,
+        "monthlyEssential": 11838.86
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-03",
+      "month": "2025-03",
+      "assets": [
+        {
+          "id": "demo-cash-2025-03",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 51255.67
+        },
+        {
+          "id": "demo-fund-2025-03",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 133799.08
+        },
+        {
+          "id": "demo-home-2025-03",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1680800
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-03",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 8279.98
+        },
+        {
+          "id": "demo-mortgage-2025-03",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 595900
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4815.7,
+        "plannedExpense": 0,
+        "monthlyEssential": 11071.74
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-04",
+      "month": "2025-04",
+      "assets": [
+        {
+          "id": "demo-cash-2025-04",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 53498.39
+        },
+        {
+          "id": "demo-fund-2025-04",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 134293.68
+        },
+        {
+          "id": "demo-home-2025-04",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1683000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-04",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 5934.5
+        },
+        {
+          "id": "demo-mortgage-2025-04",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 592750
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5230.46,
+        "plannedExpense": 0,
+        "monthlyEssential": 11692.77
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-05",
+      "month": "2025-05",
+      "assets": [
+        {
+          "id": "demo-cash-2025-05",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 60034.62
+        },
+        {
+          "id": "demo-fund-2025-05",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 139689.04
+        },
+        {
+          "id": "demo-home-2025-05",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1685200
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-05",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 3761.52
+        },
+        {
+          "id": "demo-mortgage-2025-05",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 589600
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5723.85,
+        "plannedExpense": 15000,
+        "monthlyEssential": 11790.81
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-06",
+      "month": "2025-06",
+      "assets": [
+        {
+          "id": "demo-cash-2025-06",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 53934.54
+        },
+        {
+          "id": "demo-fund-2025-06",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 139397.72
+        },
+        {
+          "id": "demo-home-2025-06",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1687400
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-06",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 8986.17
+        },
+        {
+          "id": "demo-mortgage-2025-06",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 586450
+        }
+      ],
+      "liquidity": {
+        "debtDue": 4631.52,
+        "plannedExpense": 32000,
+        "monthlyEssential": 10756.85
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-07",
+      "month": "2025-07",
+      "assets": [
+        {
+          "id": "demo-cash-2025-07",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 61284.91
+        },
+        {
+          "id": "demo-fund-2025-07",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 140396.3
+        },
+        {
+          "id": "demo-home-2025-07",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1689600
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-07",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 17605.48
+        },
+        {
+          "id": "demo-mortgage-2025-07",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 583300
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5702.59,
+        "plannedExpense": 0,
+        "monthlyEssential": 11389.54
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-08",
+      "month": "2025-08",
+      "assets": [
+        {
+          "id": "demo-cash-2025-08",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 63221.3
+        },
+        {
+          "id": "demo-fund-2025-08",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 144816.2
+        },
+        {
+          "id": "demo-home-2025-08",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1691800
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-08",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 4105.86
+        },
+        {
+          "id": "demo-mortgage-2025-08",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 580150
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5782.12,
+        "plannedExpense": 0,
+        "monthlyEssential": 11797.23
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-09",
+      "month": "2025-09",
+      "assets": [
+        {
+          "id": "demo-cash-2025-09",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 62168.01
+        },
+        {
+          "id": "demo-fund-2025-09",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 162075.12
+        },
+        {
+          "id": "demo-home-2025-09",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1694000
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-09",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 10433.29
+        },
+        {
+          "id": "demo-mortgage-2025-09",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 577000
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5073.6,
+        "plannedExpense": 0,
+        "monthlyEssential": 11083.09
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-10",
+      "month": "2025-10",
+      "assets": [
+        {
+          "id": "demo-cash-2025-10",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 61032.54
+        },
+        {
+          "id": "demo-fund-2025-10",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 158195.56
+        },
+        {
+          "id": "demo-home-2025-10",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1696200
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-10",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 3528.15
+        },
+        {
+          "id": "demo-mortgage-2025-10",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 573850
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5721.39,
+        "plannedExpense": 0,
+        "monthlyEssential": 11344.28
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-11",
+      "month": "2025-11",
+      "assets": [
+        {
+          "id": "demo-cash-2025-11",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 59229.05
+        },
+        {
+          "id": "demo-fund-2025-11",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 160078.77
+        },
+        {
+          "id": "demo-home-2025-11",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1698400
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-11",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 2128.58
+        },
+        {
+          "id": "demo-mortgage-2025-11",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 570700
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5079.21,
+        "plannedExpense": 0,
+        "monthlyEssential": 10724.35
+      },
+      "note": ""
+    },
+    {
+      "id": "demo-2025-12",
+      "month": "2025-12",
+      "assets": [
+        {
+          "id": "demo-cash-2025-12",
+          "name": "储蓄卡与活期",
+          "category": "cash",
+          "amount": 65391.32
+        },
+        {
+          "id": "demo-fund-2025-12",
+          "name": "指数基金",
+          "category": "investment",
+          "amount": 164922.14
+        },
+        {
+          "id": "demo-home-2025-12",
+          "name": "自住房产",
+          "category": "property",
+          "amount": 1700600
+        }
+      ],
+      "liabilities": [
+        {
+          "id": "demo-credit-2025-12",
+          "name": "信用卡待还",
+          "category": "credit",
+          "amount": 2793.68
+        },
+        {
+          "id": "demo-mortgage-2025-12",
+          "name": "住房贷款",
+          "category": "mortgage",
+          "amount": 567550
+        }
+      ],
+      "liquidity": {
+        "debtDue": 5129.58,
+        "plannedExpense": 0,
+        "monthlyEssential": 11349.08
+      },
+      "note": ""
+    }
+  ]
+}

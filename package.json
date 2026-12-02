@@ -1,0 +1,19 @@
+{
+  "name": "heng-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "衡录：本地优先、可同步到 Supabase 的家庭资产月结簿",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/",
+    "deploy": "node scripts/deploy-vercel.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  }
+}

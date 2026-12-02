@@ -1,0 +1,342 @@
+﻿﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173c34">
+  <title>衡录 · 家庭资产月结簿</title>
+  <link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+  <svg class="icon-defs" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 6h14M5 6l-3 7h6L5 6ZM19 6l-3 7h6l-3-7ZM8 21h8"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l4-5 4 3 5-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11L4 20Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 20h16"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v16H6a2 2 0 0 1-2-2V6.5ZM4 8h14M15 12h6v5h-6a2.5 2.5 0 0 1 0-5Z"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></symbol>
+  </svg>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-seal">衡</div>
+      <div><div class="brand-name">衡录</div><div class="brand-sub">PRIVATE LEDGER</div></div>
+    </div>
+    <div class="sidebar-rule"></div>
+    <p class="nav-label">财务月结</p>
+    <nav class="side-nav" aria-label="主要导航">
+      <button class="nav-button active" data-target="overview"><svg class="icon"><use href="#i-grid"/></svg>财务总览</button>
+      <button class="nav-button" data-target="balance"><svg class="icon"><use href="#i-scale"/></svg>资产负债表</button>
+      <button class="nav-button" data-target="liquidity"><svg class="icon"><use href="#i-shield"/></svg>短期偿付能力</button>
+      <button class="nav-button" data-target="history"><svg class="icon"><use href="#i-chart"/></svg>历史快照</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <p class="local-note"><svg class="icon"><use href="#i-lock"/></svg><span>本地自动保存，云端手动备份<br>请定期导出 JSON 备份</span></p>
+      <div class="backup-actions">
+        <button class="backup-button" id="export-button">导出备份</button>
+        <button class="backup-button" id="import-button">导入恢复</button>
+      </div>
+    </div>
+  </aside>
+
+  <header class="mobile-header">
+    <div class="brand"><div class="brand-seal">衡</div><div class="brand-name">衡录</div></div>
+    <div class="mobile-backup">
+      <button id="mobile-export" aria-label="导出备份"><svg class="icon"><use href="#i-download"/></svg></button>
+      <button id="mobile-import" aria-label="导入恢复"><svg class="icon"><use href="#i-upload"/></svg></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="移动端导航">
+    <button class="nav-button active" data-target="overview">总览</button>
+    <button class="nav-button" data-target="balance">资产负债表</button>
+    <button class="nav-button" data-target="liquidity">偿付能力</button>
+    <button class="nav-button" data-target="history">历史快照</button>
+  </nav>
+
+  <main class="main">
+    <header class="topbar reveal">
+      <div>
+        <p class="eyebrow">Monthly balance book · 私人资产月结簿</p>
+        <h1>看清此刻，心中有数。</h1>
+        <p class="page-description">不记繁琐流水，只在每月留下一份清晰的财务切片。</p>
+      </div>
+      <div class="top-actions">
+        <button class="button button-quiet" id="edit-selected" disabled><svg class="icon"><use href="#i-edit"/></svg>编辑本期</button>
+        <button class="button button-primary" id="new-snapshot"><svg class="icon"><use href="#i-plus"/></svg>新增月度快照</button>
+      </div>
+    </header>
+
+    <section class="cloud-panel reveal" aria-label="Supabase 云同步">
+      <div class="cloud-identity">
+        <span class="cloud-indicator" id="cloud-indicator"><svg class="icon"><use href="#i-lock"/></svg></span>
+        <div class="cloud-copy">
+          <div class="cloud-title"><span id="cloud-status">正在检查云端连接</span></div>
+          <p class="cloud-description" id="cloud-description" aria-live="polite">本地数据不受影响</p>
+        </div>
+      </div>
+      <div class="cloud-actions">
+        <button class="button button-small button-primary" id="cloud-connect" disabled>登录云端</button>
+        <button class="button button-small button-primary" id="cloud-save" hidden disabled><svg class="icon"><use href="#i-upload"/></svg>保存到云端</button>
+        <button class="button button-small" id="cloud-import" hidden disabled><svg class="icon"><use href="#i-download"/></svg>从云端导入</button>
+        <button class="button button-small button-quiet" id="cloud-logout" hidden disabled>断开</button>
+        <button class="button button-small button-quiet" id="cloud-clear-local" title="清空浏览器本地所有快照数据" hidden><svg class="icon"><use href="#i-trash"/></svg>清空本地数据</button>
+      </div>
+    </section>
+
+    <div class="period-bar reveal">
+      <div class="period-picker">
+        <button class="icon-button" id="previous-snapshot" aria-label="上一期" disabled><svg class="icon"><use href="#i-left"/></svg></button>
+        <div class="period-chunker">
+          <button class="period-display" id="period-display" disabled aria-expanded="false" aria-haspopup="dialog">
+            <span id="period-label">尚未建立快照</span>
+            <svg class="period-display-caret icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="period-popover" id="period-popover" role="dialog" aria-label="选择账期" hidden>
+            <div class="period-calendar-toolbar">
+              <button class="icon-button period-year-prev" aria-label="上一年"><svg class="icon"><use href="#i-left"/></svg></button>
+              <div class="period-year-label" id="period-year-label">2026</div>
+              <button class="icon-button period-year-next" aria-label="下一年"><svg class="icon"><use href="#i-right"/></svg></button>
+              <button class="button button-tiny button-quiet period-jump-latest" id="period-jump-latest" type="button">最新</button>
+            </div>
+            <div class="period-calendar-grid" id="period-calendar-grid"></div>
+          </div>
+        </div>
+        <button class="icon-button" id="next-snapshot" aria-label="下一期" disabled><svg class="icon"><use href="#i-right"/></svg></button>
+      </div>
+      <div class="period-actions">
+        <span class="period-hint">建议每月固定同一天记录</span>
+        <button class="button button-small button-quiet" id="print-button" disabled>打印 / 存为 PDF</button>
+      </div>
+    </div>
+
+    <section class="empty-state reveal" id="empty-state">
+      <div class="empty-illustration" aria-hidden="true"><div class="empty-page"></div><div class="empty-page front"></div></div>
+      <p class="eyebrow">Your first statement</p>
+      <h2>从第一份月度快照开始</h2>
+      <p>填入各账户当前余额和剩余负债。无需逐笔消费记录，也能持续看清资产结构与净资产变化。</p>
+      <button class="button button-accent" id="empty-create"><svg class="icon"><use href="#i-plus"/></svg>创建第一份快照</button>
+      <div class="empty-features">
+        <span><svg class="icon"><use href="#i-check"/></svg>自动汇总三大指标</span>
+        <span><svg class="icon"><use href="#i-check"/></svg>生成历史趋势</span>
+        <span><svg class="icon"><use href="#i-lock"/></svg>本地离线保存</span>
+      </div>
+    </section>
+
+    <div id="snapshot-content" hidden>
+      <section id="overview" class="content-section" style="margin-top:0">
+        <div class="summary-grid">
+          <article class="metric-card primary reveal">
+            <div class="metric-label"><span>净资产 NET WORTH</span><span class="metric-index">01</span></div>
+            <div class="metric-value" id="net-worth">—</div>
+            <div class="metric-foot">总资产减去总负债后的真实余额</div>
+          </article>
+          <article class="metric-card reveal">
+            <div class="metric-label"><span>总资产</span><span class="metric-index">02</span></div>
+            <div class="metric-value" id="total-assets">—</div>
+            <div class="metric-foot" id="asset-count">—</div>
+          </article>
+          <article class="metric-card reveal">
+            <div class="metric-label"><span>总负债</span><span class="metric-index">03</span></div>
+            <div class="metric-value" id="total-liabilities">—</div>
+            <div class="metric-foot" id="liability-ratio">—</div>
+          </article>
+          <article class="metric-card reveal">
+            <div class="metric-label"><span>净资产环比</span><span class="metric-index">04</span></div>
+            <div class="metric-value" id="net-change">—</div>
+            <div class="metric-foot" id="net-change-percent">首期快照将作为趋势起点</div>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel reveal">
+            <div class="panel-header chart-header">
+              <div class="chart-header-title"><h2 class="panel-title">净资产时间轴</h2><p class="panel-subtitle" id="chart-subtitle">每一次记录，都是长期变化的坐标</p></div>
+              <div class="chart-header-controls">
+                <div class="segmented" aria-label="趋势指标">
+                  <button class="segment-button active" data-metric="net">净资产</button>
+                  <button class="segment-button" data-metric="assets">总资产</button>
+                  <button class="segment-button" data-metric="liabilities">总负债</button>
+                  <button class="segment-button" data-metric="all">叠加</button>
+                </div>
+                <div class="segmented" aria-label="时间范围">
+                  <button class="segment-button" data-range="6">近 6 期</button>
+                  <button class="segment-button" data-range="12">近 12 期</button>
+                  <button class="segment-button" data-range="24">近 24 期</button>
+                  <button class="segment-button active" data-range="all">全部</button>
+                </div>
+              </div>
+            </div>
+            <div class="chart-wrap" id="trend-chart"></div>
+          </article>
+          <article class="panel reveal">
+            <div class="panel-header"><div><h2 class="panel-title">本期资产构成</h2><p class="panel-subtitle">按资产性质归类，不按机构分散</p></div></div>
+            <div class="allocation-body" id="asset-allocation"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="balance" class="content-section">
+        <div class="section-heading">
+          <div><span class="section-number">01 / BALANCE SHEET</span><h2>资产负债表</h2><p id="balance-date">某一固定时点的资产与负债切片</p></div>
+        </div>
+        <div class="balance-grid">
+          <article class="panel balance-panel" id="asset-panel"></article>
+          <article class="panel balance-panel liability-panel" id="liability-panel"></article>
+        </div>
+        <div class="equation">
+          <div class="equation-item"><span>总资产</span><strong id="equation-assets">—</strong></div>
+          <span class="equation-operator">−</span>
+          <div class="equation-item"><span>总负债</span><strong id="equation-liabilities">—</strong></div>
+          <span class="equation-operator">=</span>
+          <div class="equation-item equation-result"><span>净资产</span><strong id="equation-net">—</strong></div>
+        </div>
+      </section>
+
+      <section id="liquidity" class="content-section">
+        <div class="section-heading">
+          <div><span class="section-number">02 / LIQUIDITY</span><h2>短期偿付能力</h2><p>不追求完整现金流表，只确认近期是否缺钱、应急储备是否充足。</p></div>
+        </div>
+        <div class="liquidity-grid">
+          <article class="panel liquidity-status" id="liquidity-status"></article>
+          <article class="panel liquidity-metrics" id="liquidity-metrics"></article>
+        </div>
+        <div class="snapshot-note" id="snapshot-note" hidden><svg class="icon"><use href="#i-note"/></svg><span></span></div>
+      </section>
+    </div>
+
+    <section id="history" class="content-section">
+      <div class="section-heading">
+        <div><span class="section-number">03 / ARCHIVE</span><h2>历史快照</h2><p>每月一期，保留当时的真实余额，不随本期修改而变化。</p></div>
+      </div>
+      <article class="panel history-panel">
+        <div class="table-wrap">
+          <table class="history-table">
+            <thead><tr><th>账期</th><th>总资产</th><th>总负债</th><th>净资产</th><th>备注</th><th>净资产变化</th><th>操作</th></tr></thead>
+            <tbody id="history-body"></tbody>
+          </table>
+        </div>
+        <div class="history-footer"><span id="history-count">共 0 期记录</span><span>负债金额请始终填写正数，计算净资产时自动扣减。</span></div>
+      </article>
+    </section>
+
+    <footer class="footer"><span>衡录 · 家庭资产月结簿</span><span>仅用于个人财务记录，不构成投资建议。清除浏览器数据前请先导出备份。</span></footer>
+  </main>
+
+  <dialog id="snapshot-dialog" aria-labelledby="dialog-title">
+    <form id="snapshot-form" novalidate>
+      <header class="dialog-header">
+        <div><h2 id="dialog-title">新增月度快照</h2><p>记录同一时点的真实余额，负债填写正数。</p></div>
+        <button type="button" class="icon-button" id="close-dialog" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="dialog-body">
+        <section class="form-section">
+          <div class="form-section-heading"><h3><span>00</span>账期</h3><button type="button" class="button button-small button-quiet" id="copy-previous">复制最近一期的账户与余额</button></div>
+          <div class="month-field"><label class="field-label" for="snapshot-month">记录月份</label><input class="field-input" id="snapshot-month" type="month" required></div>
+        </section>
+        <section class="form-section">
+          <div class="form-section-heading"><h3><span>01</span>资产账户</h3><button type="button" class="button button-small button-quiet" data-add-kind="asset"><svg class="icon"><use href="#i-plus"/></svg>添加资产</button></div>
+          <div class="account-editor" id="asset-editor"></div>
+        </section>
+        <section class="form-section">
+          <div class="form-section-heading"><h3><span>02</span>负债项目</h3><button type="button" class="button button-small button-quiet" data-add-kind="liability"><svg class="icon"><use href="#i-plus"/></svg>添加负债</button></div>
+          <div class="account-editor" id="liability-editor"></div>
+        </section>
+        <section class="form-section">
+          <div class="form-section-heading"><h3><span>03</span>近期资金安排</h3><p>没有数据可填 0，不影响资产负债表</p></div>
+          <div class="liquidity-form-grid">
+            <div><label class="field-label" for="debt-due">未来 3 个月还款</label><div class="input-with-unit"><input class="field-input liquidity-number" id="debt-due" type="number" min="0" step="0.01" value="0"><span class="input-unit">元</span></div><p class="field-help">含本金与利息</p></div>
+            <div><label class="field-label" for="planned-expense">已确定的大额支出</label><div class="input-with-unit"><input class="field-input liquidity-number" id="planned-expense" type="number" min="0" step="0.01" value="0"><span class="input-unit">元</span></div><p class="field-help">如学费、税费、装修</p></div>
+            <div><label class="field-label" for="monthly-essential">月均必要开支</label><div class="input-with-unit"><input class="field-input liquidity-number" id="monthly-essential" type="number" min="0" step="0.01" value="0"><span class="input-unit">元</span></div><p class="field-help">用于估算应急覆盖月数</p></div>
+          </div>
+        </section>
+        <section class="form-section">
+          <div class="form-section-heading"><h3><span>04</span>本期备注</h3><p>记录变化原因，不必强行拆解</p></div>
+          <label class="field-label" for="snapshot-note-input">例如：年终奖到账、基金市值上涨、提前偿还部分贷款</label>
+          <textarea class="field-textarea" id="snapshot-note-input" maxlength="500" placeholder="可选，最多 500 字"></textarea>
+        </section>
+      </div>
+      <footer class="dialog-footer">
+        <span class="dialog-footer-note">先保存到本机；登录云端后自动同步</span>
+        <div class="dialog-footer-actions"><button type="button" class="button button-quiet" id="cancel-dialog">取消</button><button type="submit" class="button button-primary"><svg class="icon"><use href="#i-check"/></svg>保存本期快照</button></div>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="cloud-import-dialog" aria-labelledby="cloud-import-title">
+    <header class="dialog-header">
+      <div><h2 id="cloud-import-title">从云端导入</h2><p>先预览差异，再决定如何处理同月记录</p></div>
+      <button type="button" class="icon-button" id="close-cloud-import" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="dialog-body">
+      <p class="import-summary" id="cloud-import-summary"></p>
+      <div class="import-stats">
+        <div class="import-stat"><strong id="cloud-total-count">0</strong><span>云端快照</span></div>
+        <div class="import-stat"><strong id="cloud-new-count">0</strong><span>新增到本机</span></div>
+        <div class="import-stat"><strong id="cloud-conflict-count">0</strong><span>同月内容冲突</span></div>
+      </div>
+      <section class="import-conflicts" id="cloud-conflicts" hidden>
+        <h3>这些月份的云端与本机内容不同</h3>
+        <p>不会静默覆盖，请在下方明确选择处理方式。</p>
+        <ul class="import-conflict-list" id="cloud-conflict-list"></ul>
+      </section>
+      <fieldset class="policy-options" id="cloud-conflict-policy" hidden>
+        <legend>冲突处理方式</legend>
+        <label class="policy-option"><input type="radio" name="cloud-conflict-choice" value="local" checked><span><strong>保留本机记录（默认）</strong><small>跳过这些月份的云端版本，其余月份正常导入。</small></span></label>
+        <label class="policy-option"><input type="radio" name="cloud-conflict-choice" value="cloud"><span><strong>使用云端版本覆盖</strong><small>仅覆盖上述冲突月份，本机独有的其他月份保留。</small></span></label>
+      </fieldset>
+    </div>
+    <footer class="dialog-footer">
+      <span class="dialog-footer-note">导入只更新本机数据，不会反向修改云端</span>
+      <div class="dialog-footer-actions"><button type="button" class="button button-quiet" id="cancel-cloud-import">取消</button><button type="button" class="button button-primary" id="confirm-cloud-import"><svg class="icon"><use href="#i-check"/></svg>确认导入</button></div>
+    </footer>
+  </dialog>
+
+  <dialog id="cloud-login-dialog" aria-labelledby="cloud-login-title">
+    <form id="cloud-login-form" novalidate method="dialog">
+      <header class="dialog-header">
+        <div><h2 id="cloud-login-title">登录云端</h2><p>数据同步到 Supabase，多设备可用</p></div>
+        <button type="button" class="icon-button" id="close-cloud-login" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="dialog-body">
+        <div class="cloud-login-form">
+          <div class="cloud-login-row">
+            <label class="field-label" for="cloud-login-email">邮箱</label>
+            <input type="email" class="field-input" id="cloud-login-email" autocomplete="email" required placeholder="you@example.com">
+          </div>
+          <div class="cloud-login-row">
+            <label class="field-label" for="cloud-login-password">密码</label>
+            <input type="password" class="field-input" id="cloud-login-password" autocomplete="current-password" required placeholder="••••••••">
+          </div>
+          <div class="cloud-login-error" id="cloud-login-error" role="alert"></div>
+          <p class="cloud-login-magic">还没设置密码？<a href="#" id="cloud-login-magic-link" role="button">发送免密登录邮件</a></p>
+        </div>
+      </div>
+      <footer class="dialog-footer">
+        <span class="dialog-footer-note">安全由 Supabase 托管</span>
+        <div class="dialog-footer-actions">
+          <button type="button" class="button button-quiet" id="cancel-cloud-login">取消</button>
+          <button type="submit" class="button button-primary" id="submit-cloud-login"><svg class="icon"><use href="#i-check"/></svg>登录</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
